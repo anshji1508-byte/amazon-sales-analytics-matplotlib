@@ -19,3 +19,4 @@ Analyze Amazon sales data to extract business insights using Matplotlib.
 - Profit Analysis
 - Category Insights
 - Discount Impact Study# amazon-sales-analytics-matplotlib
+# amazon-sales-analytics-matplotlib
